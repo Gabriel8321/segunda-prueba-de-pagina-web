@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campeones LoL</title>
+    <!--Link del boostrap-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!--Link que conecta el css con html-->
+    <link rel="stylesheet" href="Assets/style.css">
+</head>
+
+<body>
+    <!--Imagenes de los logos-->
+    <img class="imagen_logo1" src="Assets/imagen/Lol logo.jpg" alt="primer logo">
+    <img class="imagen_logo2" src="Assets/imagen/Lol segundo logo.jpg" alt="segundo logo">
+
+    <!--Lista desplegable sacada de Boostrap-->
+    <div class="dropdown position-static"> <!--el "static" mantiene el menu fijo en una posicion-->
+        <button class="btn btn-secondary dropdown-toggle" type="button" id="dropdownMenuButton1"
+            data-bs-toggle="dropdown" aria-expanded="false">
+            Lista de campeones
+        </button> <!--Boton con el cual la lista se despliega-->
+        <ul class="dropdown-menu" id="dropdown-menu-data"></ul>
+    </div>
+
+
+
+    <section class="Campeones"></section> <!--Etiqueta semantica-->
+
+    <!--Link de javascript de boostrap para que funcione el dropdown-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <!--Link para conectar el script con el html-->
+    <script src="Assets/script.js"></script>
+</body>
+
+</html>

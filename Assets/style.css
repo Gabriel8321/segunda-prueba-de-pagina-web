@@ -1,0 +1,72 @@
+/*Modificacion de color del Body y ajuste del texto*/
+body {
+    background-color: #10085c;
+    text-align: center;
+}
+
+/*Modificacion de posicion de los logos*/
+.imagen_logo1 {
+    width: 250px;
+    margin: 10px;
+    position: absolute;
+    top: 1px;
+    left: 1050px;
+}
+
+.imagen_logo2{
+  width: 250px;
+  position: absolute;
+  top: 20px;
+  left: -25px;
+
+}
+
+/*Diseño del dropdown*/
+.dropdown {
+    margin: 20px 0;
+    display: inline-block;
+}
+
+/*Diseño de la lista que se despliega para que el usuario elija*/
+.dropdown-menu {
+  position: absolute; 
+  top: 100%; 
+  left: 0;
+  margin: 0;
+  z-index: 1000;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+/*Diseño de la informacion mostrada al elegir campeon en la dropdown*/
+.Campeones {
+    margin-top: 30px;
+}
+
+.Campeon {
+    margin: 15px auto;
+    padding: 15px;
+    max-width: 600px;
+    border-radius: 10px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.Campeon img {
+    width: 150px;
+    border-radius: 10px;
+}
+
+/*Diseño de los elementos de la lista para seleccionar*/
+.dropdown-item img {
+    width: 40px;
+    height: 40px;
+    border-radius: 5px;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+ul {
+    text-align: left;
+    padding-left: 20px;
+}
